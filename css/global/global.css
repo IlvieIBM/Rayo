@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after{
+    margin-top: 0%;
+}
+
+body{
+    background-color: var(--bgMain);
+    display: block;
+}
+
+a,
+button{
+    text-decoration: none;
+}
+
+h1{
+    font-size: 10rem;
+    color: var(--primaryText);
+}
+
+h2{
+    font-size: 40px;
+    font-weight: 100;
+    color: var(--primaryText);
+}
+
+h3{
+    font-size: 25px;
+    font-weight: 100;
+    color: var(--primaryText);
+}
+
+p{
+    color: var(--secondaryText);
+}
+
+.primaryButton{
+    background-color: var(--bgRed);
+    color: var(--textAlt);
+    padding: 5px 30px;
+    border: 0;
+    border-radius: 999px;
+}

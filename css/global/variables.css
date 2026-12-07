@@ -1,0 +1,13 @@
+:root{
+    --bgMain: #F7F1DA;
+    --bgPink: #FFC4CE;
+    --bgRed: #BD3A3A;
+    --bgYellow: #FFE091;
+    --bgBlue: #B4CBDE;
+
+    --primaryText: #BD3A3A;
+    --secondaryText: #1A0000;
+    --textAlt: #F7F1DA;
+
+    --borderMain: 20px;
+}

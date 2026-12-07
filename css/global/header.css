@@ -1,0 +1,48 @@
+header {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+
+    .firstContaienr {
+        background-color: var(--bgPink);
+        padding: 10px;
+        width: 100%;
+        border-radius: var(--borderMain);
+
+        .heading {
+            display: flex;
+            gap: 5px;
+
+            .logo {
+                background-color: var(--bgMain);
+                border-radius: 50%;
+                padding: 4px 10px;
+                color: var(--primaryText);
+            }
+
+            .navContainer {
+                background-color: var(--bgMain);
+                border-radius: 999px;
+                padding: 4px 10px;
+                display: flex;
+                align-items: center;
+
+                nav {
+                    display: flex;
+                    gap: 20px;
+                    a{
+                        color: var(--primaryText);
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+
+    .secondContainer {
+        background-color: var(--bgRed);
+        padding: 10px;
+        width: 100%;
+        border-radius: var(--borderMain);
+    }
+}
