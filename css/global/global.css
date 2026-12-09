@@ -64,4 +64,8 @@ img{
     padding: 5px 30px;
     border: 0;
     border-radius: 999px;
+    &:hover{
+        background-color: var(--primaryHover);
+        transform: translateY(-2px);
+    }
 }

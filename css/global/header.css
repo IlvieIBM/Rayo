@@ -35,6 +35,9 @@ header {
                     a{
                         color: var(--primaryText);
                         font-size: 14px;
+                        &:hover{
+                            text-decoration: underline;
+                        }
                     }
                 }
             }
@@ -79,6 +82,13 @@ header {
                 border-radius: 50%;
                 border: none;
                 color: var(--primaryText);
+                background-color: var(--bgMain);
+
+                &:hover{
+                    background-color: var(--buttonHover);
+                    transform: translateY(-2px);
+                }
+
                 &:first-child{
                     font-size: 15px;
                 }
