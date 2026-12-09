@@ -13,6 +13,9 @@ a,
 button{
     text-decoration: none;
 }
+a{
+    color: var(--primaryText);
+}
 
 h1{
     font-size: 10rem;
@@ -30,21 +33,25 @@ h3{
     font-weight: 100;
     color: var(--primaryText);
 }
-
-p{
-    color: var(--secondaryText);
+h4{
+    font-size: 20px;
+    font-weight: 100;
+    color: var(--primaryText);
 }
 
-.layout{
+p{
+    color: var(--primaryText);
+}
+
+img{
+    max-width: 100%;
+}
+
+.globalContainer{
     max-width: 70em;
     margin-inline: auto;
     display: flex;
     gap: 10px;
-}
-.globalContainer{
-    max-width: 70em;
-    margin-inline: auto;
-    
 }
 .primaryButton{
     background-color: var(--bgRed);
