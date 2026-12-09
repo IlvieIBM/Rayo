@@ -1,0 +1,46 @@
+.journal{
+    .globalContainer{
+        width: 100%;
+    .journalImg{
+        width: 80%;
+        position: relative;
+        background-color: var(--bgBlue);
+        border-radius: var(--borderMain);
+        padding: 50px;
+        img{
+            border-radius: var(--borderMain);
+             max-height: 100%;
+                    object-fit: cover;
+                    object-position: center;
+                    display: block;
+        }
+        .journalHeading{
+            position: absolute;
+            background-color: var(--bgYellow);
+            border-radius: 999px;
+            top: 50%;
+            left: 50%; 
+            h2{
+                font-style: italic;
+                margin: 0;
+                padding: 5px 30px;
+            }
+        }
+    }
+    .journalLinks{
+        width: 100%;
+         padding: 20px;
+         .journalList{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            justify-content: center;
+            align-items: flex-end;
+            height: 100%;
+            a{
+                font-size: 40px;
+            }
+         }
+    }
+     }
+}
