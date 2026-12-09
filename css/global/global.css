@@ -9,6 +9,11 @@ body{
     display: block;
 }
 
+header,
+section{
+     margin-bottom: 80px;
+}
+
 a,
 button{
     text-decoration: none;
