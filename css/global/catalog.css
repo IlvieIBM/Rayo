@@ -1,0 +1,111 @@
+.catalog {
+    .globalContainer {
+        flex-direction: column;
+
+        .catalogItems {
+            display: flex;
+            overflow-x: auto;
+             scrollbar-color: var(--bgRed) var(--bgPink);
+            gap: 10px;
+
+            .item {
+                display: flex;
+                flex-direction: column;
+
+                .itemImg {
+                    padding: 20px 40px;
+                    border-radius: var(--borderMain);
+
+                    img {
+                        max-width: max-content;
+                        height: 150px;
+                    }
+                }
+
+                .itemInfo {
+                    display: flex;
+                    background-color: var(--bgMainAlt);
+                    padding: 5px 15px;
+                    border-radius: var(--borderMain);
+                    justify-content: space-between;
+                    margin-bottom: 15px;
+                    align-items: center;
+
+                    .infoText {
+                        
+                        .infoHeading {
+                            display: flex;
+                            gap: 10px;
+
+                            h3 {
+                                margin: 0%;
+                                font-size: 16px;
+                            }
+
+                            span {
+                                color: var(--primaryText);
+                            }  
+                        }
+                         p{
+                                font-size: 12px;
+                                margin: 0;
+                        }
+                       
+                    }
+
+                    .itemButton {
+                        display: flex;
+                        justify-content: flex-end;
+                        
+                        button {
+                            height: 25px;
+                            width: 25px;
+                            border-radius: 50%;
+                            border: none;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            img {
+                                height: 13px;
+                            }
+                        }
+                    }
+                }
+
+                &:nth-child(1) .itemImg {
+                    background-color: var(--bgYellow);
+                }
+
+                &:nth-child(2) .itemImg {
+                    background-color: var(--bgBlue);
+                }
+
+                &:nth-child(3) .itemImg {
+                    background-color: var(--bgPink);
+                }
+
+                &:nth-child(4) .itemImg {
+                    background-color: var(--bgRed);
+                }
+
+                &:nth-child(5) .itemImg {
+                    background-color: var(--bgYellow);
+                }
+
+                &:nth-child(6) .itemImg {
+                    background-color: var(--bgYellow);
+                }
+
+                &:nth-child(7) .itemImg {
+                    background-color: var(--bgPink);
+                }
+            }
+        }
+
+        .catalogButton {
+            display: flex;
+            justify-content: flex-end;
+        }
+    }
+
+}
