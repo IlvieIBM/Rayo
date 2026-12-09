@@ -1,0 +1,66 @@
+.designer {
+    
+    .globalContainer {
+        flex-direction: column;
+        background-color: var(--bgYellow);
+        border-radius: var(--borderMain);
+        padding: 20px;
+
+        .designerHeading {
+            display: flex;
+            justify-content: space-between;
+
+            h2 {
+                max-width: 40%;
+                margin-bottom: 0%;
+            }
+
+            button {
+                height: fit-content;
+                padding:10px 30px ;
+            }
+        }
+
+        .designerInfo {
+            display: flex;
+            flex-direction: row;
+
+            .designerParagraph {
+                width: 100%;
+                p{
+                    color: var(--secondaryText);
+                    max-width: 90%;
+                    margin-bottom: 60px;
+                }
+                .paragraphImgs {
+                    background-color: var(--bgMain);
+                    border-radius: var(--borderMain);
+                    width: fit-content;
+                    height: fit-content;
+                    display: flex;
+                    gap: 10px;
+                    justify-content: center;
+                    padding: 50px;
+                    img {
+                       height: 200px;
+                    }
+
+                }
+            }
+
+            .designerImg {
+                height: 400px;
+                width: 100%;
+                
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: center;
+                    border-radius: var(--borderMain);
+                    display: block;
+                }
+            }
+        }
+    }
+}
