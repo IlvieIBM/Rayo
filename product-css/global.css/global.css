@@ -1,0 +1,100 @@
+*,
+*::before,
+*::after {
+    margin-top: 0%;
+}
+
+body {
+    background-color: var(--bgMain);
+    display: block;
+}
+
+header,
+section {
+    margin-bottom: 80px;
+}
+
+a,
+button {
+    text-decoration: none;
+}
+
+a {
+    color: var(--primaryText);
+}
+
+h1 {
+    font-size: 10rem;
+    color: var(--primaryText);
+
+    @media (max-width:940px) {
+        font-size: 5rem;
+    }
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 100;
+    color: var(--primaryText);
+     @media (max-width:740px) {
+        font-size: 25px;
+    }
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: 100;
+    color: var(--primaryText);
+     @media (max-width:740px) {
+        font-size: 20px;
+    }
+}
+
+h4 {
+    font-size: 20px;
+    font-weight: 100;
+    color: var(--primaryText);
+
+    @media (max-width:740px) {
+        font-size: 15px;
+    }
+}
+
+p {
+    color: var(--primaryText);
+    @media (max-width:740px) {
+        font-size: 12px;
+    }
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    max-width: 70em;
+    margin-inline: auto;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+    @media (max-width:740px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.primaryButton {
+    background-color: var(--bgRed);
+    color: var(--textAlt);
+    padding: 5px 30px;
+    border: 0;
+    border-radius: 999px;
+
+    &:hover {
+        background-color: var(--primaryHover);
+        transform: translateY(-2px);
+    }
+}

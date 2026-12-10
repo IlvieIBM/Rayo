@@ -1,0 +1,16 @@
+:root{
+    --bgMain: #F7F1DA;
+    --bgMainAlt: #FFFFFF;
+    --buttonHover: #E8E2CC;
+    --bgPink: #FFC4CE;
+    --bgRed: #BD3A3A;
+    --primaryHover: #A33333;
+    --bgYellow: #FFE091;
+    --bgBlue: #B4CBDE;
+
+    --primaryText: #BD3A3A;
+    --secondaryText: #1A0000;
+    --textAlt: #F7F1DA;
+
+    --borderMain: 20px;
+}
