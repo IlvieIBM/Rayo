@@ -12,9 +12,13 @@
             display: block;
 
         }
+        @media (max-width:740px) {
+             order: 2;
+        }
     }
 
     .diyInfo {
+       
         h2{
             margin-bottom: 20px;
         }
@@ -32,6 +36,12 @@
                 height: 300px;
                 transform: scale(-1, 1);
             }
+            @media (max-width:740px) {
+                display: none;
+            }
+        }
+        @media (max-width:740px) {
+             order: 1;
         }
     }
 }

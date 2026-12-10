@@ -1,24 +1,33 @@
 footer,
 footer * {
     color: var(--textAlt);
+
     .footerLayout {
         background-color: var(--bgRed);
         padding: 20px;
         border-radius: var(--borderMain);
         margin-bottom: 50px;
         display: grid;
-        grid-template-rows: 2fr 0.5fr;
+        grid-template-rows: 6fr 0.5fr;
+
         .contactInfo {
             display: grid;
             grid-template-columns: 2fr 1fr 1fr 1fr 2fr;
             padding-bottom: 30px;
             margin-bottom: 20px;
-            border-bottom: 1px solid var(--textAlt);
+
+            @media (max-width:740px) {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
 
             .footerHeading {
                 h3 {
                     margin: 0%;
                     font-size: 80px;
+                    @media (max-width:740px) {
+                        font-size: 40px;
+                    }
                 }
             }
 
@@ -98,6 +107,7 @@ footer * {
                 h4 {
                     margin: 0%;
                     padding-bottom: 15px;
+                    
                 }
 
                 input {
@@ -114,8 +124,20 @@ footer * {
 
         .copyright {
             color: var(--textAlt);
-            display: flex;
+            display: inline-flex;
             justify-content: space-between;
+            padding-top: 10px;
+            align-items: center;
+            border-top: 1px solid var(--textAlt);
+
+            a,
+            p {
+                margin: 0;
+                line-height: 1;
+                @media (max-width:740px) {
+                    font-size: 12px;
+                }
+            }
 
             a:hover {
                 text-decoration: underline;
