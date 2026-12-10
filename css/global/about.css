@@ -3,8 +3,6 @@
     justify-content: center;
 
     .diyImg {
-        width: 100%;
-
         img {
             width: 100%;
             height: 520px;
@@ -17,8 +15,6 @@
     }
 
     .diyInfo {
-        width: 100%;
-
         h2{
             margin-bottom: 20px;
         }

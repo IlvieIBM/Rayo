@@ -1,70 +1,84 @@
 *,
 *::before,
-*::after{
+*::after {
     margin-top: 0%;
 }
 
-body{
+body {
     background-color: var(--bgMain);
     display: block;
 }
 
 header,
-section{
-     margin-bottom: 80px;
+section {
+    margin-bottom: 80px;
 }
 
 a,
-button{
+button {
     text-decoration: none;
 }
-a{
+
+a {
     color: var(--primaryText);
 }
 
-h1{
+h1 {
     font-size: 10rem;
     color: var(--primaryText);
+    @media (max-width:940px) {
+                   font-size: 5rem;
+                }
 }
 
-h2{
+h2 {
     font-size: 40px;
     font-weight: 100;
     color: var(--primaryText);
 }
 
-h3{
+h3 {
     font-size: 25px;
     font-weight: 100;
     color: var(--primaryText);
 }
-h4{
+
+h4 {
     font-size: 20px;
     font-weight: 100;
     color: var(--primaryText);
 }
 
-p{
+p {
     color: var(--primaryText);
 }
 
-img{
+img {
     max-width: 100%;
 }
 
-.globalContainer{
+.globalContainer {
     max-width: 70em;
     margin-inline: auto;
-    display: flex;
-    gap: 10px;
 }
-.primaryButton{
+
+.splitLayout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    @media (max-width:740px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.primaryButton {
     background-color: var(--bgRed);
     color: var(--textAlt);
     padding: 5px 30px;
     border: 0;
     border-radius: 999px;
-    &:hover{
+
+    &:hover {
         background-color: var(--primaryHover);
         transform: translateY(-2px);
     }

@@ -5,7 +5,6 @@ header {
     .firstContainer {
         background-color: var(--bgPink);
         padding: 20px;
-        width: 100%;
         border-radius: var(--borderMain);
 
         .heading {
@@ -32,48 +31,59 @@ header {
                 nav {
                     display: flex;
                     gap: 20px;
-                    a{
+
+                    a {
                         color: var(--primaryText);
                         font-size: 14px;
-                        &:hover{
+
+                        &:hover {
                             text-decoration: underline;
                         }
                     }
                 }
+                @media (max-width:940px) {
+                    display: none;
+                }
             }
         }
-        .hero{
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-                gap: 30px;
-                h1{
-                    width: max-content;
-                    margin: 0%;
-                }
-                p{
-                    max-width: 65%;
-                    font-size: 20px;
-                    text-align: center;
-                    color: var(--secondaryText);
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+
+            h1 {
+                max-width: max-content;
+                margin: 0%;
+            }
+
+            p {
+               padding: 0 50px;
+                font-size: 20px;
+                text-align: center;
+                color: var(--secondaryText);
+                @media (max-width:940px) {
+                   font-size: 15px;
                 }
             }
+        }
     }
 
     .secondContainer {
         background-color: var(--bgRed);
-        padding: 10px;
-        width: 100%;
         border-radius: var(--borderMain);
         padding: 20px;
-        .buttons{
+
+        .buttons {
             display: flex;
             justify-content: flex-end;
             gap: 5px;
             width: 100%;
             padding-bottom: 20px;
-            button{
+
+            button {
                 display: flex;
                 justify-content: center;
                 align-items: center;
@@ -84,32 +94,35 @@ header {
                 color: var(--primaryText);
                 background-color: var(--bgMain);
 
-                &:hover{
+                &:hover {
                     background-color: var(--buttonHover);
                     transform: translateY(-2px);
                 }
 
-                &:first-child{
+                &:first-child {
                     font-size: 15px;
                 }
-                img{
-                height: 12px;
+
+                img {
+                    height: 12px;
+                }
             }
-            }
-            
+
         }
-        .collection{
+
+        .collection {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            grid-template-rows: repeat(3, 1fr);
+            grid-row: auto;
             justify-items: center;
             align-items: center;
             gap: 0%;
             background-color: var(--bgMain);
             border-radius: var(--borderMain);
             padding: 25px 15px;
-            img{
-                height: 140px;
+
+            img {
+                max-height: 140px;
             }
         }
     }

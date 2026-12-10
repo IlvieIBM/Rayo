@@ -1,17 +1,16 @@
 footer,
 footer * {
     color: var(--textAlt);
-
-    .globalContainer {
+    .footerLayout {
         background-color: var(--bgRed);
         padding: 20px;
-        flex-direction: column;
         border-radius: var(--borderMain);
         margin-bottom: 50px;
-
+        display: grid;
+        grid-template-rows: 2fr 0.5fr;
         .contactInfo {
-            display: flex;
-            justify-content: space-between;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 2fr;
             padding-bottom: 30px;
             margin-bottom: 20px;
             border-bottom: 1px solid var(--textAlt);
@@ -35,15 +34,15 @@ footer * {
                     text-decoration: none;
                     gap: 5px;
                     padding: 0;
-                   
-                   a
-                   {
-                    opacity: 50%;
-                    &:hover{
-                    opacity: 100%;
-                    text-decoration: underline;
-                   }
-                   }
+
+                    a {
+                        opacity: 50%;
+
+                        &:hover {
+                            opacity: 100%;
+                            text-decoration: underline;
+                        }
+                    }
                 }
             }
 
@@ -59,14 +58,15 @@ footer * {
                     text-decoration: none;
                     gap: 5px;
                     padding: 0;
-                    a
-                   {
-                    opacity: 50%;
-                    &:hover{
-                    opacity: 100%;
-                    text-decoration: underline;
-                   }
-                   }
+
+                    a {
+                        opacity: 50%;
+
+                        &:hover {
+                            opacity: 100%;
+                            text-decoration: underline;
+                        }
+                    }
                 }
             }
 
@@ -82,14 +82,15 @@ footer * {
                     text-decoration: none;
                     gap: 5px;
                     padding: 0;
-                    a
-                   {
-                    opacity: 50%;
-                    &:hover{
-                    opacity: 100%;
-                    text-decoration: underline;
-                   }
-                   }
+
+                    a {
+                        opacity: 50%;
+
+                        &:hover {
+                            opacity: 100%;
+                            text-decoration: underline;
+                        }
+                    }
                 }
             }
 
@@ -100,13 +101,12 @@ footer * {
                 }
 
                 input {
-                    display: flex;
-                    flex-direction: column;
+                    width: 90%;
                     text-decoration: none;
                     padding: 0;
                     background: transparent;
                     border: none;
-                   border-bottom: 1px solid var(--textAlt);
+                    border-bottom: 1px solid var(--textAlt);
 
                 }
             }
@@ -121,5 +121,6 @@ footer * {
                 text-decoration: underline;
             }
         }
+
     }
 }
