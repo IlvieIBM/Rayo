@@ -1,5 +1,5 @@
-.similar {
-    .similarItems {
+.recommendation {
+    .recommendationItems {
         display: flex;
         overflow-x: auto;
         scrollbar-color: var(--bgRed) var(--bgPink);

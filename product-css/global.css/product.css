@@ -1,0 +1,106 @@
+.productLayout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+    .productSelection {
+         display: flex;
+            flex-direction: column;
+            gap: 10px;
+        .productImg {
+            background-color: var(--bgMainAlt);
+            border-radius: var(--borderMain);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            img{
+                height: 300px;
+            }
+        }
+        .productDetails{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            .productCare{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                h2{
+                    font-size: 16px;
+                }
+            }
+            .productDelivery{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                h2{
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+
+    .productInfo {
+        background-color: var(--bgMainAlt);
+        border-radius: var(--borderMain);
+        padding: 20px;
+
+        .heading {
+            display: flex;
+            justify-content: space-between;
+            line-height: 1;
+
+            .title {
+                h1 {
+                    font-size: 40px;
+                    margin: 0;
+                }
+            }
+
+            .price {
+                font-size: 30px;
+                color: var(--primaryText);
+                display: flex;
+                align-items: center;
+            }
+        }
+
+        .description {
+            h2 {
+                font-size: 20px;
+                margin: 0%;
+                font-weight: bold;
+            }
+        }
+
+        .features {
+            margin-bottom: 20px;
+
+            h2 {
+                font-size: 20px;
+                margin: 0%;
+                font-weight: bold;
+
+            }
+
+            .featureList {
+                list-style: none;
+                padding: 0;
+
+                .featureItem {
+                    display: flex;
+                    gap: 10px;
+                    margin: 0;
+
+                    h3 {
+                        font-size: 16px;
+                        font-weight: bold;
+                        margin: 0;
+                    }
+
+                    p {
+                        margin: 0;
+                    }
+                }
+            }
+        }
+    }
+}
